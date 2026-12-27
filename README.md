@@ -6,43 +6,43 @@ A fully responsive, modern, and feature-rich **E-Commerce Web Application** buil
 
 ## Features
 
-- 🌓 **Dark / Light Mode Toggle**  
+- **Dark / Light Mode Toggle**  
   Switch between light and dark themes, saved in `localStorage`.
 
-- 🔍 **Smart Search Functionality**  
+- **Smart Search Functionality**  
   Instantly search products by name using dynamic route filtering.
 
-- 🛍️ **Category-Based Browsing**  
+- **Category-Based Browsing**  
   Browse products based on category from the home or menu.
 
-- 🧾 **Detailed Product View**  
+- **Detailed Product View**  
   View complete information about a selected product.
 
-- 🛒 **Add to Cart / Remove from Cart**  
+- **Add to Cart / Remove from Cart**  
   Fully functional cart with quantity control and local state.
 
-- ➕ **Quantity Increment / Decrement**  
+- **Quantity Increment / Decrement**  
   Easily adjust quantity from the cart interface.
 
-- 🔔 **Toast Notifications**  
+- **Toast Notifications**  
   User feedback for actions like add/remove using `react-toastify`.
 
-- 🧭 **Sidebar Navigation**  
+- **Sidebar Navigation**  
   Toggle sidebar menu for navigation (especially mobile-friendly).
 
-- 🔝 **Auto Scroll-To-Top**  
+- **Auto Scroll-To-Top**  
   Automatically scrolls to top on route change for smooth UX.
 
-- 💅 **Framer Motion Animations**  
+- **Framer Motion Animations**  
   Smooth entrance/exit animations using `framer-motion`.
 
-- 💯 **Fully Responsive Design**  
+- **Fully Responsive Design**  
   Mobile-first layout using TailwindCSS for seamless device support.
 
-- 🧩 **Reusable UI Components**  
+- **Reusable UI Components**  
   Modular design with `ProductCard`, `Skeleton`, `Carousel`, etc.
 
-- 🧠 **Redux Toolkit Integration**  
+- **Redux Toolkit Integration**  
   Global state management for cart and products using modern Redux.
 
 ---
